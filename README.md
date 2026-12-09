@@ -1,4 +1,3 @@
-[README_perfil_GitHub.md](https://github.com/user-attachments/files/36101256/README_perfil_GitHub.md)
 # Tomás Gioino Zahnd
 
 <p align="left">
