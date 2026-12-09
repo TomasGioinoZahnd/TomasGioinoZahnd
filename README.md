@@ -1,8 +1,9 @@
+[README_perfil_GitHub.md](https://github.com/user-attachments/files/36101256/README_perfil_GitHub.md)
 # Tomás Gioino Zahnd
 
 <p align="left">
   <img src="https://img.shields.io/badge/Status-Information%20Security%20Student-blue?style=flat-square" alt="Status" />
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity%20%7C%20SOC%20Analyst%20%7C%20IT-green?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Focus-SOC%20Analyst%20(L1)%20%7C%20IT%20Support-green?style=flat-square" alt="Focus" />
   <img src="https://img.shields.io/badge/Location-C%C3%B3rdoba%2C%20Argentina-lightgrey?style=flat-square" alt="Location" />
 </p>
 
@@ -10,45 +11,48 @@
 
 ### About Me
 
-Advanced student of the **Bachelor's Degree in Information Security** at Universidad Siglo 21 (awarded an academic merit scholarship).
-Focused on defensive security (*Blue Team*), network analysis, infrastructure monitoring, and process automation.
+I am a student of the **Bachelor's Degree in Information Security** at Universidad Siglo 21.
+I have knowledge of alert monitoring and analysis with Wazuh, log analysis, networking, Linux systems and virtual machines, applied in a home lab published on GitHub.
+Looking for my first position as a SOC Level 1 Analyst or in IT Support, preferably remote (also hybrid or on-site in Córdoba, Argentina), available 9:00 am to 8:00 pm CET (5:00 am to 4:00 pm in Argentina).
 
-- **Current interests:** Vulnerability analysis, SIEM, network traffic analysis, and server hardening.
-- **Currently learning:** Python for security, Bash scripting, and hands-on labs on TryHackMe / HackTheBox.
-- **Ask me about:** Cybersecurity, TCP/IP networking, Linux, Docker, and secure architectures.
+- **Currently learning:** Windows events and Sysmon, Active Directory, phishing analysis and EDR/XDR.
+- **Training:** SOC Level 1 and Level 2 courses (Academia DOJO), Cybersecurity Foundations Bootcamp (BASE4 Security) and Junior Cybersecurity Analyst career path (Cisco Networking Academy).
+
+---
+
+### Featured Project
+
+**[Wazuh Home Lab](https://github.com/TomasGioinoZahnd/wazuh-home-lab)**: a SIEM/XDR lab on VirtualBox with five documented scenarios. Each one ends with a triage conclusion (verdict, priority and escalation decision) and is mapped to MITRE ATT&CK.
+
+- SSH brute force (T1110.001, T1021.004)
+- Active Response: automatic IP blocking (T1110)
+- File Integrity Monitoring (T1565.001)
+- Privilege escalation: new user and sudo (T1136.001, T1548.003)
+- Port scan with nmap and custom detection rules (T1046)
 
 ---
 
 ### Technologies & Tools
 
-**Networking & Security**
+**SOC & Networking**
 
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-red?style=for-the-badge)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-303030?style=for-the-badge&logo=nmap&logoColor=white)
 ![TCP/IP & OSI Model](https://img.shields.io/badge/Networking-TCP%2FIP%20%7C%20OSI-blue?style=for-the-badge)
 
-**Systems & DevOps**
+**Systems**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
-**Languages & Scripting**
+**Scripting**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
----
-
-### Featured Projects & Labs
-
-- **AI Assistant Infrastructure & VPS Hardening:** Deployed on a Linux VPS with Docker, PostgreSQL, and n8n, applying configuration best practices and access control.
-- **IoT Automation & Monitoring:** End-to-end system using Arduino microcontrollers and relational databases for telemetry capture.
-- **Traffic Analysis Labs:** PCAP packet capture and analysis with Wireshark, plus audit scanning with Nmap.
 
 ---
 
@@ -60,8 +64,5 @@ Focused on defensive security (*Blue Team*), network analysis, infrastructure mo
   </a>
   <a href="mailto:tomasgioino@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://tryhackme.com/p/tomasgioino" target="_blank">
-    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red" alt="TryHackMe" />
   </a>
 </p>
